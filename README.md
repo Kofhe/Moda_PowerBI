@@ -265,7 +265,7 @@ O uso do `CONCATENATEX` permite retornar todos os valores que possuem a mesma fr
 Abaixo está a implementação completa da medida criada no Power BI.
 
 <p align="center">
-    <img src="docs/medida_dax.png" width="900">
+    <img src="imagem/medida_dax.png" alt = "Medida DAX" width="900">
 </p>
 
 ---
