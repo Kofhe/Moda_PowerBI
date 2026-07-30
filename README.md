@@ -58,7 +58,7 @@ Após a limpeza e transformação dos dados, foi desenvolvido um dashboard para 
 O painel reúne medidas de média, mediana e moda, além da distribuição das variáveis categóricas utilizadas durante o estudo.
 
 <p align="center">
-    <img src="docs/dashboard.png" width="900">
+    <img src="imagem/dashboard.png" width="900">
 </p>
 
 ---
